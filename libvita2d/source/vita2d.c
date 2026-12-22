@@ -511,7 +511,7 @@ static int vita2d_init_internal(unsigned int temp_pool_size, SceGxmMultisampleMo
 	static const SceGxmBlendInfo blend_info_add = {
 		.colorFunc = SCE_GXM_BLEND_FUNC_ADD,
 		.alphaFunc = SCE_GXM_BLEND_FUNC_ADD,
-		.colorSrc  = SCE_GXM_BLEND_FACTOR_ONE,
+		.colorSrc  = SCE_GXM_BLEND_FACTOR_SRC_ALPHA,
 		.colorDst  = SCE_GXM_BLEND_FACTOR_ONE,
 		.alphaSrc  = SCE_GXM_BLEND_FACTOR_ONE,
 		.alphaDst  = SCE_GXM_BLEND_FACTOR_ONE,
